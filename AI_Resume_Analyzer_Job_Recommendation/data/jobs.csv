@@ -1,0 +1,7 @@
+job_title,company,location,required_skills,description
+Junior Python Developer,CodeCraft,Hyderabad,"python, sql, git, rest api","Build and test Python services, work with SQL databases and REST APIs."
+Data Analyst,InsightWorks,Hyderabad,"python, sql, excel, power bi, statistics","Prepare reports, clean datasets, analyze trends and build dashboards."
+Machine Learning Intern,ModelMinds,Remote,"python, pandas, numpy, scikit-learn, machine learning","Prepare data, train baseline models and evaluate machine learning experiments."
+NLP Intern,LanguageLabs,Hyderabad,"python, nlp, machine learning, scikit-learn","Clean text data, build text classification pipelines and evaluate models."
+Frontend Developer,PixelNest,Remote,"html, css, javascript, git","Create responsive user interfaces and collaborate with product teams."
+Data Science Intern,DataSpring,Bengaluru,"python, pandas, numpy, statistics, machine learning, data visualization","Explore datasets, engineer features and communicate analytical findings."

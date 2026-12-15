@@ -1,0 +1,18 @@
+CHARISHMA SEELAM
+B.Tech Computer Science and Engineering | 2026
+
+SUMMARY
+Computer Science graduate interested in Python, Data Science and Machine Learning.
+
+TECHNICAL SKILLS
+Python, SQL, Pandas, NumPy, Scikit-learn, Machine Learning, NLP, Data Analysis, Git
+
+PROJECT
+AI-Driven NLP Framework for Hate Speech Detection
+Preprocessed text data, used TF-IDF feature extraction and trained classification models.
+
+SOFT SKILLS
+Communication, Teamwork, Problem Solving, Willingness to Learn
+
+EDUCATION
+B.Tech - Computer Science and Engineering
